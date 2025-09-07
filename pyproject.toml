@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "loghero"
+name = "AhmetX-LogHero"
 version = "1.0.0"
 authors = [
     {name = "Ahmet KAHRAMAN (AhmetXHero)", email = "ahmetxhero@gmail.com"},
@@ -35,9 +35,9 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/ahmetxhero/loghero"
-"Bug Reports" = "https://github.com/ahmetxhero/loghero/issues"
-"Source" = "https://github.com/ahmetxhero/loghero"
+"Homepage" = "https://github.com/ahmetxhero/AhmetX-LogHero"
+"Bug Reports" = "https://github.com/ahmetxhero/AhmetX-LogHero/issues"
+"Source" = "https://github.com/ahmetxhero/AhmetX-LogHero"
 
 [project.scripts]
 loghero = "loghero.cli:main"

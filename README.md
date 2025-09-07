@@ -20,12 +20,12 @@ LogHero is a powerful command-line tool designed to analyze system log files and
 
 ### From PyPI (Recommended)
 ```bash
-pip install loghero
+pip install AhmetX-LogHero
 ```
 
 ### From Source
 ```bash
-git clone https://github.com/loghero/loghero.git
+git clone https://github.com/ahmetxhero/AhmetX-LogHero.git
 cd loghero
 pip install -e .
 ```
@@ -168,12 +168,11 @@ LogHero works out of the box with sensible defaults, but you can customize detec
 
 We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
 
-### Development Setup
-```bash
-git clone https://github.com/loghero/loghero.git
+### Development
+# Test PyPI'dan install et
+pip install --index-url https://test.pypi.org/simple/ AhmetX-LogHero/loghero.git
 cd loghero
 pip install -e ".[dev]"
-```
 
 ### Running Tests
 ```bash
@@ -187,8 +186,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🆘 Support
 
 - **Documentation**: [https://loghero.readthedocs.io](https://loghero.readthedocs.io)
-- **Issues**: [GitHub Issues](https://github.com/ahmetxhero/loghero/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/ahmetxhero/loghero/discussions)
+- **Issues**: [GitHub Issues](https://github.com/ahmetxhero/AhmetX-LogHero/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/ahmetxhero/AhmetX-LogHero/discussions)
 - **Developer**: [AhmetXHero](https://ahmetxhero.web.app/) - [YouTube](https://www.youtube.com/@ahmetxhero) - [LinkedIn](https://www.linkedin.com/in/ahmetxhero)
 
 ## 🙏 Acknowledgments

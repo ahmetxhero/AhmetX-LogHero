@@ -10,14 +10,14 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
-    name="loghero",
+    name="AhmetX-LogHero",
     version="1.0.0",
     author="Ahmet KAHRAMAN (AhmetXHero)",
     author_email="ahmetxhero@gmail.com",
     description="System log analyzer for detecting suspicious activities",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/ahmetxhero/loghero",
+    url="https://github.com/ahmetxhero/AhmetX-LogHero",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -47,7 +47,7 @@ setup(
     },
     keywords="log analysis security ssh brute-force system administration",
     project_urls={
-        "Bug Reports": "https://github.com/ahmetxhero/loghero/issues",
-        "Source": "https://github.com/ahmetxhero/loghero",
+        "Bug Reports": "https://github.com/ahmetxhero/AhmetX-LogHero/issues",
+        "Source": "https://github.com/ahmetxhero/AhmetX-LogHero",
     },
 )
